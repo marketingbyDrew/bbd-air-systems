@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<title>BBD Air Systems, the new brand</title>
+<link rel="icon" href="logos/Icon/favicon-32.png">
+<link rel="apple-touch-icon" href="logos/Icon/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Chakra+Petch:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121212;--red:#D22F22;--grey:#F2F2F2;--steel:#C9CBCC;--pad:clamp(20px,5vw,72px);--head:"Chakra Petch",Archivo,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--grey);font:18px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--head);font-weight:700;margin:0;line-height:.98}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.cut{clip-path:polygon(0 0,calc(100% - var(--c,18px)) 0,100% var(--c,18px),100% 100%,0 100%)}
+.btn{--c:16px;display:inline-flex;align-items:center;gap:10px;font:700 19px var(--head);text-decoration:none;padding:16px 26px;background:var(--red);color:#fff}
+.btn.ghost{background:var(--grey);color:var(--ink)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* hero */
+.hero{padding:calc(48px + env(safe-area-inset-top,0px)) 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(52px,9vw,128px)}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{max-width:36ch;color:#C2C2C2;margin:22px 0 30px}
+.hero .logo{justify-self:end;width:min(100%,420px);padding-bottom:56px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.bend{height:64px;background:var(--grey);clip-path:polygon(0 100%,100% 0,100% 100%);margin-top:64px}
+
+/* sections */
+section{padding:88px 0}
+.light{background:var(--grey);color:var(--ink)}
+.no{font:700 15px var(--head);color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.no::before{content:"";width:14px;height:14px;background:var(--red);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+h2{font-size:clamp(40px,6vw,80px);margin-bottom:18px}
+.lede{max-width:46ch;font-size:19px;margin:0 0 40px}
+.light .lede{color:#444}
+.dark .lede{color:#C2C2C2}
+
+/* website */
+.shots{display:grid;grid-template-columns:2.4fr 1fr 1fr;gap:18px;align-items:end}
+.shots figure{margin:0}
+.shots img{border:1px solid rgba(18,18,18,.15)}
+.shots .ph img{border-radius:22px;border:6px solid var(--ink)}
+figcaption{font-weight:600;font-size:15px;margin-top:10px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:48px 0 36px;padding:0;list-style:none;border-top:3px solid var(--ink)}
+.feats li{padding-top:18px}
+.feats b{display:block;font:700 21px var(--head);margin-bottom:6px}
+.feats span{color:#444;font-size:16px}
+
+/* bulldog */
+.dog{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.dog .big{background:#1C1C1C;padding:clamp(28px,6vw,72px)}
+.why{list-style:none;padding:0;margin:0}
+.why li{padding:20px 0;border-top:1px solid #333}
+.why li:last-child{border-bottom:1px solid #333}
+.why b{display:block;font:700 22px var(--head);margin-bottom:4px}
+.why span{color:#C2C2C2;font-size:17px}
+.variants{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.variants div{background:#1C1C1C;padding:22px}
+
+/* logos */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{margin:0}
+.tile a{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:12%;border:1px solid rgba(18,18,18,.12);text-decoration:none}
+.tile a img{max-height:100%;width:auto}
+.tile .bk{background:var(--ink)} .tile .wh{background:#fff}
+.note{font-size:15px;color:#444;margin-top:18px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cards img{box-shadow:0 20px 40px rgba(0,0,0,.45)}
+
+/* colour + type */
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:56px}
+.sw div{aspect-ratio:1/1.1;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:600;font-size:15px}
+.sw b{font:700 22px var(--head);display:block}
+.type{display:grid;grid-template-columns:1fr 1fr;gap:40px;border-top:3px solid var(--ink);padding-top:28px}
+.type .a{font:700 clamp(56px,8vw,112px)/.9 var(--head)}
+.type .b{font-size:clamp(28px,3.4vw,40px);line-height:1.2}
+.type small{display:block;font:600 15px Archivo;color:#444;margin-top:12px}
+
+/* guide */
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px}
+.pages a{display:block;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+
+/* download */
+.dl{background:var(--red);color:#fff}
+.dl .wrap{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.dl h2{margin:0}
+.dl p{margin:12px 0 0;max-width:44ch}
+.dl .btn{background:var(--ink)}
+.todo{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.todo li{display:flex;gap:14px;align-items:baseline;font-size:17px;padding:14px 0;border-bottom:1px solid #333}
+.todo li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--red);transform:translateY(2px)}
+footer{padding:40px 0 56px;border-top:4px solid var(--red);font-size:15px;color:#A8A8A8}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .hero .wrap,.dog,.cards,.type{grid-template-columns:1fr}
+  .hero .logo{justify-self:start;width:220px;padding-bottom:0;order:-1}
+  .shots{grid-template-columns:1fr 1fr}.shots .dt{grid-column:1/-1}
+  .feats,.grid,.sw{grid-template-columns:1fr 1fr}
+  .pages{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>The new <em>BBD.</em></h1>
+      <p>Logo, website, business cards and a guide that keeps it all consistent. Everything on this page is ready to use.</p>
+      <div class="btns">
+        <a class="btn cut" href="website/">Open the website</a>
+        <a class="btn ghost cut" href="BBD-Brand-Package.zip" download>Download everything</a>
+      </div>
+    </div>
+    <img class="logo" src="logos/Stacked/BBD-stacked-reverse.svg" alt="BBD Air Systems stacked logo: bulldog over red BBD letters">
+  </div>
+  <div class="bend" aria-hidden="true"></div>
+</header>
+
+<section class="light" id="website">
+  <div class="wrap">
+    <div class="no">01 Website</div>
+    <h2>Built to get the phone ringing.</h2>
+    <p class="lede">One page that says what the shop does, shows the brake, and puts the number one tap away. Dark by default, with a light mode switch in the top corner.</p>
+    <div class="shots">
+      <figure class="dt"><img src="img/site-dark-desktop.png" alt="Website on a computer, dark mode" loading="lazy"><figcaption>Computer, dark mode</figcaption></figure>
+      <figure class="ph"><img src="img/site-dark-phone.png" alt="Website on a phone, dark mode" loading="lazy"><figcaption>Phone, dark</figcaption></figure>
+      <figure class="ph"><img src="img/site-light-phone.png" alt="Website on a phone, light mode" loading="lazy"><figcaption>Phone, light</figcaption></figure>
+    </div>
+    <ul class="feats">
+      <li><b>Tap to call</b><span>Shop number sits in the header on every screen.</span></li>
+      <li><b>Quote form</b><span>Fills in an email to les@bbdair.com. No monthly fees.</span></li>
+      <li><b>The brake bends</b><span>Scroll the shop section and a sheet folds to 90°.</span></li>
+      <li><b>Service area</b><span>Newmarket and the towns around it, plus directions.</span></li>
+    </ul>
+    <a class="btn cut" href="website/" style="--c:16px">Open the website</a>
+  </div>
+</section>
+
+<section class="dark" id="logo">
+  <div class="wrap dog">
+    <div class="big"><img src="logos/Brandmark/BBD-bulldog-solid-full.svg" alt="The BBD bulldog mark in red"></div>
+    <div>
+      <div class="no">02 The bulldog</div>
+      <h2>Same dog, cut from sheet.</h2>
+      <ul class="why">
+        <li><b>Straight lines, 45° bends</b><span>Drawn the way you'd break a piece on the brake. No curves anywhere.</span></li>
+        <li><b>Hex nut eyes</b><span>Reads as eyes first, hardware second.</span></li>
+        <li><b>Custom BBD letters</b><span>Same 45° corner cuts, so the dog and the name match.</span></li>
+      </ul>
+      <div class="variants">
+        <div><img src="logos/Brandmark/BBD-bulldog-solid-white.svg" alt="Solid white bulldog"></div>
+        <div><img src="logos/Brandmark/BBD-bulldog-outline-reverse.svg" alt="Outline bulldog"></div>
+        <div><img src="logos/Icon/BBD-app-icon.svg" alt="App icon"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="logos">
+  <div class="wrap">
+    <div class="no">03 Logo files</div>
+    <h2>One for every surface.</h2>
+    <p class="lede">Truck doors, invoices, hats, the shop sign. Tap any logo to open the full file.</p>
+    <div class="grid">
+      <figure class="tile"><a class="wh" href="logos/Stacked/BBD-stacked-full.svg"><img src="logos/Stacked/BBD-stacked-full.svg" alt="Stacked logo" loading="lazy"></a><figcaption>Stacked</figcaption></figure>
+      <figure class="tile"><a class="bk" href="logos/Stacked/BBD-stacked-reverse.svg"><img src="logos/Stacked/BBD-stacked-reverse.svg" alt="Stacked logo on black" loading="lazy"></a><figcaption>Stacked, on black</figcaption></figure>
+      <figure class="tile"><a class="wh" href="logos/Horizontal/BBD-horizontal-full.svg"><img src="logos/Horizontal/BBD-horizontal-full.svg" alt="Horizontal logo" loading="lazy"></a><figcaption>Horizontal</figcaption></figure>
+      <figure class="tile"><a class="bk" href="logos/Horizontal/BBD-horizontal-reverse.svg"><img src="logos/Horizontal/BBD-horizontal-reverse.svg" alt="Horizontal logo on black" loading="lazy"></a><figcaption>Horizontal, on black</figcaption></figure>
+      <figure class="tile"><a class="wh" href="logos/Wordmark/BBD-wordmark-full.svg"><img src="logos/Wordmark/BBD-wordmark-full.svg" alt="Wordmark" loading="lazy"></a><figcaption>Wordmark</figcaption></figure>
+      <figure class="tile"><a class="wh" href="logos/Stacked/BBD-stacked-black.svg"><img src="logos/Stacked/BBD-stacked-black.svg" alt="One colour black logo" loading="lazy"></a><figcaption>One colour, black</figcaption></figure>
+      <figure class="tile"><a class="wh" href="logos/Brandmark/BBD-bulldog-outline-full.svg"><img src="logos/Brandmark/BBD-bulldog-outline-full.svg" alt="Outline bulldog" loading="lazy"></a><figcaption>Bulldog, outline</figcaption></figure>
+      <figure class="tile"><a class="wh" href="logos/Icon/BBD-icon-square.svg"><img src="logos/Icon/BBD-icon-square.svg" alt="Square icon" loading="lazy"></a><figcaption>Icon</figcaption></figure>
+    </div>
+    <p class="note">Every logo comes as SVG (sharp at any size, for printers and sign shops) and PNG (for Word, email and social).</p>
+  </div>
+</section>
+
+<section class="dark" id="cards">
+  <div class="wrap">
+    <div class="no">04 Business cards</div>
+    <h2>Ready for the printer.</h2>
+    <p class="lede">Standard 3.5 × 2 in. The QR code on the back saves your contact straight into someone's phone.</p>
+    <div class="cards">
+      <img src="business-cards/BBD-card-front-preview.png" alt="Card front: white bulldog and red BBD on black" loading="lazy">
+      <img src="business-cards/BBD-card-back-preview.png" alt="Card back: Les Roberts, phone numbers, email, address and QR code" loading="lazy">
+    </div>
+    <p style="margin-top:32px"><a class="btn cut" href="business-cards/BBD-business-card-PRINT-3.5x2-with-bleed.pdf">Print file (PDF)</a></p>
+  </div>
+</section>
+
+<section class="light" id="colour">
+  <div class="wrap">
+    <div class="no">05 Colour and type</div>
+    <h2>Black, red, steel.</h2>
+    <p class="lede">Black does most of the work. Red is the accent, used where you want eyes to land.</p>
+    <div class="sw">
+      <div style="background:#121212;color:#fff"><b>Shop black</b>#121212</div>
+      <div style="background:#D22F22;color:#fff"><b>Brake red</b>#D22F22</div>
+      <div style="background:#fff;border:1px solid #ccc"><b>White</b>#FFFFFF</div>
+      <div style="background:#C9CBCC"><b>Galvanized</b>#C9CBCC</div>
+    </div>
+    <div class="type">
+      <div><div class="a">Chakra Petch</div><small>Headlines. The corners are cut at 45°, same as the logo.</small></div>
+      <div><div class="b">Archivo for everything you read: quotes, invoices, the website.</div><small>Body text. Both fonts are free from Google Fonts.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="guide">
+  <div class="wrap">
+    <div class="no">06 Brand guide</div>
+    <h2>The rules, in three pages.</h2>
+    <p class="lede">Hand this to whoever does the truck wrap, the sign or the next print job, so it all comes out matching.</p>
+    <div class="pages">
+      <a href="brand-guide/BBD-brand-guide.pdf"><img src="brand-guide/page-1.png" alt="Brand guide page 1: the idea" loading="lazy"></a>
+      <a href="brand-guide/BBD-brand-guide.pdf"><img src="brand-guide/page-2.png" alt="Brand guide page 2: logo set and spacing" loading="lazy"></a>
+      <a href="brand-guide/BBD-brand-guide.pdf"><img src="brand-guide/page-3.png" alt="Brand guide page 3: colour, type, do and don't" loading="lazy"></a>
+    </div>
+    <a class="btn cut" href="brand-guide/BBD-brand-guide.pdf">Open the guide (PDF)</a>
+  </div>
+</section>
+
+<section class="dark" style="padding-top:0">
+  <div class="wrap">
+    <div class="no">07 Before it goes live</div>
+    <h2 style="font-size:clamp(32px,4.4vw,56px)">A few things to confirm.</h2>
+    <p class="lede">Check these and it's ready to launch.</p>
+    <ul class="todo">
+      <li>Website address (planning on bbdairsystems.ca)</li>
+      <li>Towns in the service area</li>
+      <li>The list of services under each heading</li>
+      <li>Keep the fax number and accounting email on the site?</li>
+      <li>Add the website address to the business cards?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="dl">
+  <div class="wrap">
+    <div><h2>Everything in one zip.</h2><p>All logos, the card print file, the website and the brand guide.</p></div>
+    <a class="btn cut" href="BBD-Brand-Package.zip" download>Download the package</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>BBD Air Systems · 110 Pony Drive, Unit 14, Newmarket ON</span>
+    <span>Designed by Drew · <a href="old-site/">previous site</a></span>
+  </div>
+</footer>
+</body>
+</html>
