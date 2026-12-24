@@ -457,7 +457,7 @@ if(!still){
   const bend=()=>{const r=st.getBoundingClientRect(), vh=innerHeight, q=cl((76-r.top)/(r.height-vh+76));
     const down=eo(seg(q,.03,.2)), p=seg(q,.2,.66), d=Math.round(p*90), A=p*45, z=510/(640*Math.cos(A*Math.PI/180)), out=ei(seg(q,.68,.84));
     fold.setAttribute('transform','translate(540 560) scale('+z.toFixed(4)+')'); arms[0].setAttribute('transform','rotate('+A.toFixed(2)+')'); arms[1].setAttribute('transform','rotate('+(-A).toFixed(2)+')');
-    punch.setAttribute('transform','translate(0 '+(-1800*(1-down)-1800*out).toFixed(1)+')'); deg.textContent=d+'\u00B0'; st.classList.toggle('done',d>=90)};
+    punch.setAttribute('transform','translate(0 '+(-1800*(1-down)-1800*out).toFixed(1)+')'); punch.style.visibility=q>.03&&out<1?'visible':'hidden'; deg.textContent=d+'\u00B0'; st.classList.toggle('done',d>=90)};
 
   // ---------- opening film: runs once, any scroll, tap or key skips it ----------
   let film=root.classList.contains('introing'), T0=0, it, words, K, G=-1;
